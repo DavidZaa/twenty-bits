@@ -42,6 +42,8 @@ Candidates labeled `U` are never ruled out (D-004). The math is in `02-scoring.m
 ### Other rules
 - One game per player per puzzle. Progress is saved on the server and resumes on reload.
 - The 20th counted question may be a guess.
+- A repeated question gets the earlier answer in the new wording. After "Is it a mammal?" → Yes, asking "Is it not a mammal?" gets "You already asked that: No."
+- Guessing the same animal twice is a duplicate too, so it doesn't count again.
 - Players can flag any answer as wrong. Flags never change the current game (see `03-engine.md`, Disputes).
 
 ## 3. Screens (mobile first, 375 px wide)

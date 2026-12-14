@@ -51,7 +51,7 @@ efficiency = round( 100 × mean(E over counted moves, excluding the final correc
 - `round` means round half up (12.5 → 13), not the round-half-to-even that Python's `round()` does.
 - Refunded Kind of moves are excluded.
 - Wrong guesses are included, so guessing early is costly.
-- If the game is solved on the first move, there are no moves to average. Efficiency is `null` and the share line says "Lucky first guess!". The session gets the `too_lucky` flag (see `09-safety-and-anti-cheat.md`).
+- If the game is solved on the first counted move, there are no moves to average. Refunded Kind of answers before it don't change that, since they rule nothing out. Efficiency is `null` and the share line says "Lucky first guess!". The session gets the `too_lucky` flag (see `09-safety-and-anti-cheat.md`).
 - Failed games average all 20 counted moves.
 
 ## 6. Quality squares

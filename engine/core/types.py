@@ -9,3 +9,5 @@ Label = Literal["Y", "N", "U"]
 Quality = Literal["green", "yellow", "red", "white", "black", "target"]
 
 MoveKind = Literal["question", "guess"]
+
+GameStatus = Literal["playing", "solved", "failed"]
