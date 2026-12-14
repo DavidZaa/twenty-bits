@@ -1,0 +1,104 @@
+# Common opening questions for the Animals category.
+# pipeline/prewarm.py labels every non-comment line before launch so these cost nothing at play time.
+# One canonical yes/no question per line. Keep wording neutral and short.
+
+Is it a mammal?
+Is it a bird?
+Is it a fish?
+Is it a reptile?
+Is it an amphibian?
+Is it an insect?
+Is it an invertebrate?
+Is it a spider?
+Is it a dinosaur?
+Is it extinct?
+Is it endangered?
+Does it live in water?
+Does it live in the ocean?
+Does it live in fresh water?
+Does it live on land?
+Can it fly?
+Can it swim?
+Can it climb trees?
+Does it live in trees?
+Does it live underground?
+Is it a pet?
+Is it commonly kept as a pet?
+Is it a farm animal?
+Is it domesticated?
+Is it found in North America?
+Is it found in South America?
+Is it found in Africa?
+Is it found in Asia?
+Is it found in Europe?
+Is it found in Australia?
+Is it found in Antarctica?
+Does it live in the desert?
+Does it live in the rainforest?
+Does it live in cold places?
+Does it live in the Arctic?
+Is it bigger than a cat?
+Is it bigger than a dog?
+Is it bigger than a human?
+Is it bigger than a car?
+Is it smaller than a mouse?
+Is it smaller than a human hand?
+Does it weigh more than 100 kilograms?
+Does it have fur?
+Does it have feathers?
+Does it have scales?
+Does it have a shell?
+Does it have wings?
+Does it have legs?
+Does it have four legs?
+Does it have more than four legs?
+Does it have a tail?
+Does it have horns or antlers?
+Does it have a trunk?
+Does it have stripes?
+Does it have spots?
+Is it black and white?
+Is it mostly brown?
+Is it brightly colored?
+Is it a predator?
+Does it eat meat?
+Does it eat only plants?
+Is it an omnivore?
+Does it eat insects?
+Is it venomous?
+Is it dangerous to humans?
+Can it kill a human?
+Is it nocturnal?
+Does it hibernate?
+Does it migrate?
+Does it lay eggs?
+Does it give birth to live young?
+Does it live in groups?
+Does it usually live alone?
+Is it faster than a human?
+Is it known for being slow?
+Can people ride it?
+Do people commonly eat it?
+Do humans use it for work?
+Is it known for making a loud sound?
+Can it mimic sounds?
+Is it a member of the cat family?
+Is it a member of the dog family?
+Is it a bear?
+Is it a primate?
+Is it a rodent?
+Is it a marine mammal?
+Is it a shark?
+Is it a bird of prey?
+Is it a big cat?
+Does it have hooves?
+Does it have a long neck?
+Does it have a long tail?
+Does it hop or jump to move?
+Is it commonly found in zoos?
+Is it a mascot of a sports team?
+Is it the national animal of a country?
+Is it common in cities?
+Is it considered cute by most people?
+Is it considered scary by most people?
+Does it appear in a famous animated movie?
