@@ -6,11 +6,11 @@
 | Area | Owner | Main files |
 |---|---|---|
 | Engine: scoring, rules, question engine, LLM, labeling, aggregates | David | `engine/`, `evals/` |
-| Content pipeline | David (the friend runs `schedule.py` in months David wants to play blind) | `pipeline/` |
-| Web: UI, share text, crowd map views, autocomplete | Friend | `web/` |
+| Content pipeline | David (Andrew runs `schedule.py` in months David wants to play blind) | `pipeline/` |
+| Web: UI, share text, crowd map views, autocomplete | Andrew | `web/` |
 | API contract, schema, decisions | Both | `docs/06-api.md`, `docs/05-data-model.md`, `docs/13-decisions.md` |
 
-If the friend would rather do backend work, swap the halves. The contract stays the same.
+If Andrew would rather do backend work, swap the halves. The contract stays the same.
 
 ## 2. Working in parallel
 - Agree on `06-api.md` first. The web side builds against a fake engine (canned JSON from the contract). The engine side tests with pydantic models of the same contract.
