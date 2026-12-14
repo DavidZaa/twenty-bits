@@ -43,7 +43,7 @@ docs/            Specs (start here)
 ```
 
 ## Local setup
-The real commands get filled in at M0. You need Python 3.12, the Node LTS release and Git.
+You need Python 3.12, the Node LTS release and Git. The web commands are placeholders until the Next.js app is scaffolded.
 
 macOS / Linux:
 ```bash
@@ -51,7 +51,9 @@ macOS / Linux:
 cd engine
 python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python -m pytest -q
+.venv/bin/python -m pytest -q        # tests
+.venv/bin/python -m ruff check .     # lint
+.venv/bin/python -m ruff format .    # format
 
 # Web (new terminal)
 cd web

@@ -1,0 +1,18 @@
+[project]
+name = "twenty-bits-engine"
+version = "0.1.0"
+description = "Game server for Twenty Bits: sessions, scoring, question engine and crowd map."
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+# Run from engine/, so `core`, `app`, etc. import as top-level packages.
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+# pycodestyle, pyflakes, isort, bugbear, pyupgrade and simplify on top of the basics.
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
