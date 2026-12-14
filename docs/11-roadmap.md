@@ -3,7 +3,7 @@
 **Bottom line:** a playable terminal version by Dec 20, a playable web version by Dec 27, the crowd map and a playtest by Jan 3, and a soft launch at UCLA in week 1 of winter quarter. Scope is cut to fit about two 2-hour sessions together per week plus solo time, during a break that also includes interview prep and the GRE.
 
 ## M0 · Kickoff (Dec 14–17)
-- The friend confirms and picks a half (web by default, see `12-team-workflow.md`).
+- Andrew confirms and picks a half (web by default, see `12-team-workflow.md`).
 - Create a private GitHub repo with this content, protect `main`, and add both people.
 - Create accounts: a Supabase dev project, an Anthropic API key **with a monthly spend limit set in the console**, and Vercel.
 - Decide D-001 (category scope), D-005 (stack) and the monthly budget. Name ideas for D-010 can wait.
@@ -47,7 +47,7 @@
 
 ## Calendar notes
 - Dec 24–25 and Dec 31–Jan 1 are light days. Don't plan sessions then.
-- Keep the week before David's GRE (date TBD, early January) light for him. The friend can carry web polish that week.
+- Keep the week before David's GRE (date TBD, early January) light for him. Andrew can carry web polish that week.
 
 ## v1.1 backlog (after launch; pick by what the data says)
 - Rotating daily categories (if D-001 goes that way).

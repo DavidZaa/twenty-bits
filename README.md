@@ -6,7 +6,7 @@ A daily 20 Questions game for the web.
 - **Scored in bits.** Every yes/no question earns up to 1 bit for how evenly it splits what's still possible, so a smart question beats a lucky guess.
 - **The crowd map.** When you finish, you see how everyone else hunted the same secret: the most common first questions, the paths, the sharpest question of the day, and how unusual your own path was.
 
-Built by David Zhang and a friend (name TBD) over winter break 2026–27. **Status:** specs written, code not started. Launch target: week 1 of UCLA winter quarter (Jan 5–11, 2027).
+Built by David Zhang and Andrew Fu over winter break 2026–27. **Status:** specs written, code not started. Launch target: week 1 of UCLA winter quarter (Jan 5–11, 2027).
 
 ## Start here
 1. Read `docs/01-game-spec.md` (what the game is), then `docs/11-roadmap.md` (what we're building next).
@@ -67,5 +67,5 @@ Copy `engine/.env.example` to `engine/.env` and `web/.env.example` to `web/.env.
 | Area | Owner |
 |---|---|
 | Engine: scoring, question engine, LLM, labeling, pipeline | David |
-| Web: UI, share card, crowd map views | Friend (TBD) |
+| Web: UI, share card, crowd map views | Andrew |
 | API contract, schema, decisions | Both |

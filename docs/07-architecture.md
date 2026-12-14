@@ -26,7 +26,7 @@ Pipeline scripts (run by hand on a laptop) ── load candidates, pre-warm open
 
 ## 2. Why this shape
 - **Python engine:** the hard parts (LLM calls, embeddings, scoring math, evals) are easiest in Python, and it's David's strongest language for this. It also makes a good ML portfolio piece.
-- **Next.js web:** a fast, good-looking UI with free hosting. The friend owns it.
+- **Next.js web:** a fast, good-looking UI with free hosting. Andrew owns it.
 - **One contract (`06-api.md`):** each half can be built and tested against a fake of the other.
 - **No pgvector:** a few thousand groups per category fit in memory, and brute-force cosine search takes well under a millisecond (D-006).
 
