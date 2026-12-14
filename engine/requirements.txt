@@ -1,0 +1,4 @@
+# Dev and test tooling. Runtime dependencies (FastAPI, etc.) get added as the
+# modules that need them land.
+pytest==9.2.0
+ruff==0.17.7
